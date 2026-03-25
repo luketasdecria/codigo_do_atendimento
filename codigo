@@ -1,0 +1,27 @@
+<?php 
+
+function convertfahrenheit($c) {
+
+return ($c * 9/5) + 32;
+
+}
+
+while(true){
+
+$c = readline("digite a temperatura em celsius:");
+
+if($c < -10){
+
+ echo "progama encerrado !\n";
+
+break;
+
+}
+
+$f = convertfahrenheit($c);
+
+echo "em fahreheit:".$f.
+"\n\n";
+
+
+}
